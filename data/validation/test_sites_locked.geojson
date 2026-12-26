@@ -1,0 +1,3605 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.43312,
+          28.585072
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0001",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0001.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.475197,
+          28.417403
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0002",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0002.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.438089,
+          28.445771
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0003",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0003.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53933,
+          28.415048
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0004",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0004.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.538003,
+          28.560144
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0005",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0005.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.462717,
+          28.380819
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0006",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0006.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.577501,
+          28.600086
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0007",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0007.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53943,
+          28.414956
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0008",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0008.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.471658,
+          28.580856
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0009",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0009.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.442366,
+          28.467528
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0010",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0010.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.42025,
+          28.589903
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0011",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0011.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.572622,
+          28.428768
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0012",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0012.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.520934,
+          28.482694
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0013",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0013.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.467338,
+          28.575341
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0014",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0014.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.483173,
+          28.391815
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0015",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0015.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.523647,
+          28.472268
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0016",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0016.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.444619,
+          28.481111
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0017",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0017.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.493764,
+          28.62105
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0018",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0018.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.526578,
+          28.565229
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0019",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0019.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.442868,
+          28.471579
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0020",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0020.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.532882,
+          28.482742
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0021",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0021.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.535081,
+          28.472236
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0022",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0022.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.523236,
+          28.472186
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0023",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0023.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.542307,
+          28.518112
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0024",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0024.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.447162,
+          28.555858
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0025",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0025.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.473742,
+          28.617447
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0026",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0026.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.459091,
+          28.431408
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0027",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0027.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.551706,
+          28.41626
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0028",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0028.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.498095,
+          28.618263
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0029",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0029.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.460405,
+          28.430843
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0030",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0030.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.479585,
+          28.544082
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0031",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0031.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.522117,
+          28.498099
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0032",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0032.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.573422,
+          28.604674
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0033",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0033.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.443664,
+          28.444047
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0034",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0034.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.541988,
+          28.513336
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0035",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0035.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.446794,
+          28.438126
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0036",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0036.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.53472,
+          28.487038
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0037",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0037.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.505784,
+          28.394559
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0038",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0038.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.489671,
+          28.386103
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0039",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0039.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.445443,
+          28.543349
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0040",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0040.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.45074,
+          28.441032
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0041",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0041.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.452253,
+          28.471229
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0042",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0042.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.443933,
+          28.460192
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0043",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0043.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.568402,
+          28.423074
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0044",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0044.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.496349,
+          28.392476
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0045",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0045.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.457465,
+          28.418446
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0046",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0046.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.495383,
+          28.390419
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0047",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0047.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.466215,
+          28.426137
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0048",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0048.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.429489,
+          28.39549
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0049",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0049.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.488271,
+          28.557186
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0050",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0050.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.477872,
+          28.584351
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0051",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0051.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.442852,
+          28.466436
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0052",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0052.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.467367,
+          28.383351
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0053",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0053.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.452605,
+          28.437841
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0054",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0054.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.465409,
+          28.562745
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0055",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0055.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.475469,
+          28.420285
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0056",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0056.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.464675,
+          28.557526
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0057",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0057.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.424094,
+          28.5837
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0058",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0058.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.562392,
+          28.427788
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0059",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0059.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.465165,
+          28.394037
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0060",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0060.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.560919,
+          28.430161
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0061",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0061.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.47827,
+          28.395964
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0062",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0062.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.477046,
+          28.557842
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0063",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0063.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.455318,
+          28.480106
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0064",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0064.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.473111,
+          28.424207
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0065",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0065.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.431999,
+          28.580761
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0066",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0066.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.425808,
+          28.533686
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0067",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0067.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.527416,
+          28.570355
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0068",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0068.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.445065,
+          28.478306
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0069",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0069.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.444685,
+          28.435187
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0070",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0070.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.549862,
+          28.51373
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0071",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0071.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.541693,
+          28.415726
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0072",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0072.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.438616,
+          28.464257
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0073",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0073.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.419139,
+          28.532452
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0074",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0074.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.421459,
+          28.580228
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0075",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0075.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.495796,
+          28.555604
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0076",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0076.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.473691,
+          28.567286
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0077",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0077.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.455585,
+          28.438689
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0078",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0078.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.465273,
+          28.381043
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0079",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0079.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.438537,
+          28.474183
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0080",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0080.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.479051,
+          28.6215
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0081",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0081.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.452751,
+          28.439733
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0082",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0082.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.557824,
+          28.51773
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0083",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0083.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.473354,
+          28.561608
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0084",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0084.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.419934,
+          28.585037
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0085",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0085.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.575446,
+          28.599674
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0086",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0086.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.435059,
+          28.584947
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0087",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0087.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.553874,
+          28.421543
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0088",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0088.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.477481,
+          28.567668
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0089",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0089.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.490253,
+          28.545872
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0090",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0090.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.449448,
+          28.451431
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0091",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0091.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.462986,
+          28.392452
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0092",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0092.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.494908,
+          28.543982
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0093",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0093.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.447348,
+          28.479889
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0094",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0094.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.488805,
+          28.379623
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0095",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0095.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.450586,
+          28.43878
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0096",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0096.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.45109,
+          28.4385
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0097",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0097.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.462784,
+          28.418981
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0098",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0098.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.444986,
+          28.448263
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0099",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0099.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.447354,
+          28.480159
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0100",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0100.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.468018,
+          28.582546
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0101",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0101.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.428818,
+          28.589119
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0102",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0102.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46509,
+          28.570961
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0103",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0103.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.553279,
+          28.511411
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0104",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0104.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.533936,
+          28.501217
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0105",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0105.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.448234,
+          28.465167
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0106",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0106.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.524499,
+          28.469456
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0107",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0107.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.568751,
+          28.424871
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0108",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0108.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.539866,
+          28.561101
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0109",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0109.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.498415,
+          28.38486
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0110",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0110.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.429596,
+          28.382316
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0111",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0111.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.458672,
+          28.422123
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0112",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0112.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.542893,
+          28.414711
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0113",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0113.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.427383,
+          28.580032
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0114",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0114.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.478361,
+          28.395512
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0115",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0115.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.568964,
+          28.420988
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0116",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0116.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.508081,
+          28.392441
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0117",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0117.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.428056,
+          28.582636
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0118",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0118.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.465844,
+          28.38807
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0119",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0119.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.444935,
+          28.437167
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0120",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0120.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.577641,
+          28.425335
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0121",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0121.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.465414,
+          28.562926
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0122",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0122.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.463636,
+          28.543651
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0123",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0123.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.544684,
+          28.515
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0124",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0124.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46907,
+          28.570708
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0125",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0125.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.52925,
+          28.570141
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0126",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0126.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.485824,
+          28.383015
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0127",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0127.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.471343,
+          28.422796
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0128",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0128.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.532808,
+          28.479676
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0129",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0129.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.448382,
+          28.453886
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0130",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0130.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44218,
+          28.437217
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0131",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0131.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.450508,
+          28.475231
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0132",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0132.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.495552,
+          28.614521
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0133",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0133.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.525443,
+          28.569039
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0134",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0134.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.451466,
+          28.476927
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0135",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0135.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.429207,
+          28.59272
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0136",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0136.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.498716,
+          28.389005
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0137",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0137.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.520908,
+          28.473041
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0138",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0138.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.467219,
+          28.425397
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0139",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0139.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.493802,
+          28.388283
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0140",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0140.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.484445,
+          28.542189
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0141",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0141.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.502313,
+          28.385781
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0142",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0142.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.421081,
+          28.380212
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0143",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0143.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.531893,
+          28.484114
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0144",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0144.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.528915,
+          28.470546
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0145",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0145.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.542454,
+          28.417697
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0146",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0146.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.447928,
+          28.447489
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0147",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0147.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.448713,
+          28.454963
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0148",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0148.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.568007,
+          28.423622
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0149",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0149.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.471503,
+          28.425319
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0150",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0150.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.431203,
+          28.59061
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0151",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0151.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.477536,
+          28.556931
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0152",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0152.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.503974,
+          28.391344
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0153",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0153.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.44409,
+          28.449272
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0154",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0154.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.550027,
+          28.516343
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0155",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0155.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.47993,
+          28.384025
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0156",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0156.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.539861,
+          28.560921
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0157",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0157.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.467291,
+          28.547013
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0158",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0158.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.452343,
+          28.479528
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0159",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0159.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.528585,
+          28.46956
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0160",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0160.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.497426,
+          28.555393
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0161",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0161.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.496873,
+          28.384347
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0162",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0162.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.454499,
+          28.48003
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0163",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0163.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.46842,
+          28.424383
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0164",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0164.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.511969,
+          28.379919
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0165",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0165.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.445874,
+          28.464668
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0166",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0166.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.498799,
+          28.388191
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0167",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0167.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.543819,
+          28.517272
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0168",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0168.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.542909,
+          28.513409
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0169",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0169.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.54151,
+          28.416632
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0170",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0170.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.500493,
+          28.382115
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0171",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0171.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.56398,
+          28.594749
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0172",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0172.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.443459,
+          28.479508
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0173",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0173.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.490159,
+          28.546234
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0174",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0174.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.451202,
+          28.438949
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0175",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0175.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.441461,
+          28.459244
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0176",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0176.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.545682,
+          28.416103
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0177",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0177.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.515235,
+          28.392941
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0178",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0178.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.442266,
+          28.542955
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0179",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0179.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.453159,
+          28.439726
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0180",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0180.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.492555,
+          28.391644
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0181",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0181.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.489953,
+          28.550478
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0182",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0182.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.437351,
+          28.582379
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0183",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0183.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.565487,
+          28.606268
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0184",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0184.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.522962,
+          28.473544
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0185",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0185.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.433368,
+          28.586962
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0186",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0186.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.463156,
+          28.562516
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0187",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0187.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.448655,
+          28.46128
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0188",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0188.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.474162,
+          28.561233
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0189",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0189.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.554313,
+          28.520413
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0190",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0190.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.533622,
+          28.564917
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0191",
+        "split": "test",
+        "stratum": "class_built_up",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0191.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.452106,
+          28.478089
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0192",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0192.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.529047,
+          28.617148
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0193",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0193.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.424654,
+          28.532354
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0194",
+        "split": "test",
+        "stratum": "class_cropland",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0194.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.51443,
+          28.393407
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0195",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0195.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.470085,
+          28.579171
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0196",
+        "split": "test",
+        "stratum": "class_bare_land",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0196.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.523913,
+          28.620491
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0197",
+        "split": "test",
+        "stratum": "class_other_vegetation",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0197.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.539147,
+          28.415954
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0198",
+        "split": "test",
+        "stratum": "class_trees",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0198.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.446722,
+          28.461585
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0199",
+        "split": "test",
+        "stratum": "spectral_change_top5pct",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0199.png"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          77.4949,
+          28.391601
+        ]
+      },
+      "properties": {
+        "site_id": "TEST_0200",
+        "split": "test",
+        "stratum": "class_water",
+        "year_t1": 2020,
+        "year_t2": 2025,
+        "chip_path": "chips/test/TEST_0200.png"
+      }
+    }
+  ]
+}

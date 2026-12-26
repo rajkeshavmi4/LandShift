@@ -1,0 +1,609 @@
+{
+  "aoi": "greater_noida",
+  "display_name": "Greater Noida, India",
+  "crs_metric": "EPSG:32643",
+  "bounds_metric": [
+    736600.0,
+    3141670.0,
+    752830.0,
+    3168610.0
+  ],
+  "pixel_size_m": 10,
+  "season": "spring_rabi",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "split_summary": {
+    "buffer": {
+      "pixels": 465465,
+      "area_ha": 4654.65
+    },
+    "train": {
+      "pixels": 2346716,
+      "area_ha": 23467.16
+    },
+    "val": {
+      "pixels": 751195,
+      "area_ha": 7511.95
+    },
+    "test": {
+      "pixels": 808986,
+      "area_ha": 8089.86
+    }
+  },
+  "test_lock_sha256": "ae238ad44e454b8eb6986503f60d4dc7e510664ca06034e160c1653a08a6ec8f",
+  "attributions": [
+    "Contains modified Copernicus Sentinel data [2019-2026].",
+    "\u00a9 ESA WorldCover project 2020-2021 / Contains modified Copernicus Sentinel data.",
+    "Dynamic World (Google / World Resources Institute / National Geographic Society, CC-BY-4.0)."
+  ],
+  "disclaimer": "LandShift reports visible land cover change only. It never claims legal ownership, property boundaries, title, or encroachment.",
+  "yearly_metadata": [
+    {
+      "year": 2019,
+      "season": "spring_rabi",
+      "date_start": "2019-02-15",
+      "date_end": "2019-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 9,
+      "s2_unique_dates": [
+        "2019-02-19",
+        "2019-02-24",
+        "2019-03-01",
+        "2019-03-06",
+        "2019-03-11",
+        "2019-03-16",
+        "2019-03-21",
+        "2019-03-26",
+        "2019-03-31"
+      ],
+      "s2_scene_ids": [
+        "20190219T052851_20190219T053948_T43RGM",
+        "20190224T052819_20190224T053649_T43RGM",
+        "20190301T052741_20190301T053122_T43RGM",
+        "20190306T052709_20190306T053522_T43RGM",
+        "20190311T052641_20190311T053430_T43RGM",
+        "20190316T052649_20190316T053602_T43RGM",
+        "20190321T052641_20190321T053954_T43RGM",
+        "20190326T052649_20190326T053240_T43RGM",
+        "20190331T052651_20190331T054003_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 16.58,
+      "dw_scene_count": 8,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 2,
+      "n_obs_median": 8.0,
+      "n_obs_p95": 9.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "79b389bc01ea17bad188a061fc0de0c729baef130500283901133b5db29b79ff",
+        "n_obs.tif": "59e55f62b48f309072c74423c2308e61c132d615863a6c2e90462af9b3b5370a",
+        "dw_probs6.tif": "b6fdacbb5a9c47abbde838498517bd2773ecf4ed7bc2e7fe7616b7eefb6d2d2c",
+        "dw_class.tif": "c4dd2442385835cb4815eddfb28301327b40a2d559dd7a77fe412bd918a723ec",
+        "dw_conf.tif": "28ea413f5479bfd88c0dce0e739206d61c10f7526e6312ca7dc84cd99591443a"
+      },
+      "generated_at_utc": "2026-12-24T17:39:54.893541+00:00"
+    },
+    {
+      "year": 2020,
+      "season": "spring_rabi",
+      "date_start": "2020-02-15",
+      "date_end": "2020-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 9,
+      "s2_unique_dates": [
+        "2020-02-19",
+        "2020-02-24",
+        "2020-02-29",
+        "2020-03-05",
+        "2020-03-10",
+        "2020-03-15",
+        "2020-03-20",
+        "2020-03-25",
+        "2020-03-30"
+      ],
+      "s2_scene_ids": [
+        "20200219T052849_20200219T053831_T43RGM",
+        "20200224T052811_20200224T053954_T43RGM",
+        "20200229T052739_20200229T053618_T43RGM",
+        "20200305T052711_20200305T053544_T43RGM",
+        "20200310T052649_20200310T053327_T43RGM",
+        "20200315T052641_20200315T053521_T43RGM",
+        "20200320T052649_20200320T053338_T43RGM",
+        "20200325T052641_20200325T053612_T43RGM",
+        "20200330T052649_20200330T053037_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 24.38,
+      "dw_scene_count": 6,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 3,
+      "n_obs_median": 6.0,
+      "n_obs_p95": 7.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": "ESA/WorldCover/v100",
+        "weak_label_pixels_by_class": {
+          "water": 22446,
+          "trees": 20995,
+          "other_vegetation": 66,
+          "cropland": 374,
+          "built_up": 740770,
+          "bare_land": 0
+        },
+        "weak_label_total_pixels": 784651
+      },
+      "files_sha256": {
+        "s2_bands.tif": "69fd2bd6e7fe323875601420c4807910bfa0e5699de85775ae8df85b452f870d",
+        "n_obs.tif": "93d3ef16b7f53d93845d53998e951d786bc085d01aa2154f42ef904903545952",
+        "dw_probs6.tif": "0103d3c7c3e5b3038a81bcb606967b6f43b9427e2e046d559ebc999a754643a4",
+        "dw_class.tif": "5b2f0050b8928719b5dbd54c70d0f6294f50ffb103da880f5a3d3b0a89479669",
+        "dw_conf.tif": "a6d8c107dd447e31f607567f56bcf2dca488c12f66ce59a1e99f0bd47aacb683"
+      },
+      "generated_at_utc": "2026-12-24T17:36:06.924471+00:00"
+    },
+    {
+      "year": 2021,
+      "season": "spring_rabi",
+      "date_start": "2021-02-15",
+      "date_end": "2021-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 10,
+      "s2_unique_dates": [
+        "2021-02-18",
+        "2021-02-23",
+        "2021-02-28",
+        "2021-03-05",
+        "2021-03-10",
+        "2021-03-15",
+        "2021-03-20",
+        "2021-03-25",
+        "2021-03-30"
+      ],
+      "s2_scene_ids": [
+        "20210218T052851_20210218T053346_T43RGM",
+        "20210223T052819_20210223T053251_T43RGM",
+        "20210228T052751_20210228T052923_T43RGM",
+        "20210305T052709_20210305T052854_T43RGM",
+        "20210310T052651_20210310T052837_T43RGM",
+        "20210310T052651_20210310T054056_T43RGM",
+        "20210315T052649_20210315T053959_T43RGM",
+        "20210320T052651_20210320T053615_T43RGM",
+        "20210325T052649_20210325T053408_T43RGM",
+        "20210330T052641_20210330T053823_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 3.98,
+      "dw_scene_count": 9,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 7,
+      "n_obs_median": 9.0,
+      "n_obs_p95": 10.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": "ESA/WorldCover/v200",
+        "weak_label_pixels_by_class": {
+          "water": 6498,
+          "trees": 238,
+          "other_vegetation": 0,
+          "cropland": 0,
+          "built_up": 489759,
+          "bare_land": 0
+        },
+        "weak_label_total_pixels": 496495
+      },
+      "files_sha256": {
+        "s2_bands.tif": "aca839beb268a4e90e2da8e89f8bd32b8e8c8472c8064ac67a6bcbe6d55605d7",
+        "n_obs.tif": "e3aaf36759e484ef8749dfaf1f21f03366db979f72d50cce667cf7ac19f8a54a",
+        "dw_probs6.tif": "c9c3d7eaa4b460a7db19244e825bd61583bf5099e013ba272e53c46bbaa051db",
+        "dw_class.tif": "33958159eadca4c035c8a44392d15cc5dbfde84173c638b6e657fff5106c37d3",
+        "dw_conf.tif": "ed966b5a63a01274041ab70b0b1dce54a988076c6f4a8ed4257b466a26eff1ce"
+      },
+      "generated_at_utc": "2026-12-24T17:46:17.974950+00:00"
+    },
+    {
+      "year": 2022,
+      "season": "spring_rabi",
+      "date_start": "2022-02-15",
+      "date_end": "2022-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 8,
+      "s2_unique_dates": [
+        "2022-02-18",
+        "2022-02-28",
+        "2022-03-05",
+        "2022-03-10",
+        "2022-03-15",
+        "2022-03-20",
+        "2022-03-25",
+        "2022-03-30"
+      ],
+      "s2_scene_ids": [
+        "20220218T052849_20220218T053644_T43RGM",
+        "20220228T052749_20220228T054031_T43RGM",
+        "20220305T052721_20220305T054013_T43RGM",
+        "20220310T052649_20220310T053819_T43RGM",
+        "20220315T052651_20220315T053616_T43RGM",
+        "20220320T052649_20220320T053950_T43RGM",
+        "20220325T052651_20220325T053632_T43RGM",
+        "20220330T052639_20220330T053927_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 4.76,
+      "dw_scene_count": 11,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 6,
+      "n_obs_median": 8.0,
+      "n_obs_p95": 8.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "5684ab138065b5167bbf95a2ee9643ff64f5fe5d5d87beb097acd6cd0b77e8c6",
+        "n_obs.tif": "8e46c33af232c4e87f28bedae9888cf32057075cb3d52b498fe64e8cd06eaa2a",
+        "dw_probs6.tif": "1a22e7a41dcaa63e4f4b860419df61a59676c5e48b6285b3a9fd008e5b0ae9da",
+        "dw_class.tif": "e7236e2df117df7f07ee98113fd7b140c7feca63527ef2df466492e4fc843339",
+        "dw_conf.tif": "59886b98911063d8e34af3b0be1151c8e39a4e88ffb83c0b5389f41d4980d9a3"
+      },
+      "generated_at_utc": "2026-12-24T17:48:52.611677+00:00"
+    },
+    {
+      "year": 2023,
+      "season": "spring_rabi",
+      "date_start": "2023-02-15",
+      "date_end": "2023-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 8,
+      "s2_unique_dates": [
+        "2023-02-18",
+        "2023-02-23",
+        "2023-02-28",
+        "2023-03-05",
+        "2023-03-10",
+        "2023-03-15",
+        "2023-03-25",
+        "2023-03-30"
+      ],
+      "s2_scene_ids": [
+        "20230218T052901_20230218T053651_T43RGM",
+        "20230223T052829_20230223T053419_T43RGM",
+        "20230228T052751_20230228T053351_T43RGM",
+        "20230305T052719_20230305T053523_T43RGM",
+        "20230310T052641_20230310T053133_T43RGM",
+        "20230315T052649_20230315T053446_T43RGM",
+        "20230325T052649_20230325T053122_T43RGM",
+        "20230330T052641_20230330T053115_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 10.6,
+      "dw_scene_count": 7,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 5,
+      "n_obs_median": 7.0,
+      "n_obs_p95": 8.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "1c924227215745f2fb27d379c8d15d92854972245ea0a36dd61d3086ee682f30",
+        "n_obs.tif": "0a0cba50c2fdc4f1f9840e4a4c79e4676e952de052a3b7815ddea768c73c25df",
+        "dw_probs6.tif": "0046aeff267eb4ef9eb88adcf1c4024b49fbcabc2bc4134f9e1804cb343a4722",
+        "dw_class.tif": "87bbc62a1e9266a9f1d525dad0f5d894e0825836e901991affb8a7bed2736475",
+        "dw_conf.tif": "cc878c80c7588f784b0ae2c2d60817be21f7fd47c79afe2dbc19d46613408068"
+      },
+      "generated_at_utc": "2026-12-24T17:51:18.013210+00:00"
+    },
+    {
+      "year": 2024,
+      "season": "spring_rabi",
+      "date_start": "2024-02-15",
+      "date_end": "2024-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 8,
+      "s2_unique_dates": [
+        "2024-02-18",
+        "2024-02-23",
+        "2024-02-28",
+        "2024-03-04",
+        "2024-03-09",
+        "2024-03-14",
+        "2024-03-19",
+        "2024-03-29"
+      ],
+      "s2_scene_ids": [
+        "20240218T052909_20240218T053641_T43RGM",
+        "20240223T052831_20240223T053517_T43RGM",
+        "20240228T052749_20240228T053352_T43RGM",
+        "20240304T052721_20240304T053524_T43RGM",
+        "20240309T052639_20240309T053132_T43RGM",
+        "20240314T052641_20240314T053947_T43RGM",
+        "20240319T052649_20240319T053111_T43RGM",
+        "20240329T052649_20240329T053112_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 11.4,
+      "dw_scene_count": 6,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 5,
+      "n_obs_median": 6.0,
+      "n_obs_p95": 8.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "bdbabb788a571ea208b97cfc8ed1cddb8420b5f122ade60a69bae60f9cf718a9",
+        "n_obs.tif": "f7cb4af779701194ddc0f384d6a321a80b51bf33d1dc1b8c8a579a63fb6d667e",
+        "dw_probs6.tif": "37e976d9c9269f682b6b1da8aadfb7593e77e771f343c10e3e5e16e4383bb53b",
+        "dw_class.tif": "d734e2da35c5e3599c84330a3d1702895ba1cfd9bdbb344e344ed13b630038eb",
+        "dw_conf.tif": "627199d5475e7e43f43691480c6fdc966416de63f4d1d17530caf0863099c92f"
+      },
+      "generated_at_utc": "2026-12-24T17:53:45.440993+00:00"
+    },
+    {
+      "year": 2025,
+      "season": "spring_rabi",
+      "date_start": "2025-02-15",
+      "date_end": "2025-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 10,
+      "s2_unique_dates": [
+        "2025-02-17",
+        "2025-02-22",
+        "2025-03-04",
+        "2025-03-09",
+        "2025-03-14",
+        "2025-03-19",
+        "2025-03-24",
+        "2025-03-29",
+        "2025-03-31"
+      ],
+      "s2_scene_ids": [
+        "20250217T052931_20250217T053430_T43RGM",
+        "20250222T052739_20250222T053036_T43RGM",
+        "20250222T052739_20250222T054100_T43RGM",
+        "20250304T052649_20250304T054049_T43RGM",
+        "20250309T052711_20250309T053627_T43RGM",
+        "20250314T052649_20250314T054014_T43RGM",
+        "20250319T052711_20250319T053558_T43RGM",
+        "20250324T052649_20250324T054002_T43RGM",
+        "20250329T052841_20250329T053314_T43RGM",
+        "20250331T053241_20250331T053237_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 9.68,
+      "dw_scene_count": 9,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 6,
+      "n_obs_median": 9.0,
+      "n_obs_p95": 10.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "b83e8a8b474381b067b20e5c4bf3cfcbebd9a8f3fa6dfb47e8c5d7851650280b",
+        "n_obs.tif": "c7e86095cbd878bec2032dec73f13c71bed2344cbe1ea3c38776a32b01cfd049",
+        "dw_probs6.tif": "2f4f16f9646cbe49af6e36e7548207bde8b0fb411dc9a3027e03fe4cf123ecf0",
+        "dw_class.tif": "e79c6f97274cf5cee1a2ccc8f8ff399af5d3e96a0319886bab4d3749fb2018b8",
+        "dw_conf.tif": "604287b9d8a19af511ff46dd1d7257303343ed562894ae917ae05b1c1aea3fce"
+      },
+      "generated_at_utc": "2026-12-25T05:15:00.754544+00:00"
+    },
+    {
+      "year": 2026,
+      "season": "spring_rabi",
+      "date_start": "2026-02-15",
+      "date_end": "2026-03-31",
+      "crs_metric": "EPSG:32643",
+      "bounds_metric": [
+        736600.0,
+        3141670.0,
+        752830.0,
+        3168610.0
+      ],
+      "pixel_size_m": 10,
+      "shape_hw": [
+        2694,
+        1623
+      ],
+      "s2_collection": "COPERNICUS/S2_SR_HARMONIZED",
+      "s2_scene_count": 10,
+      "s2_unique_dates": [
+        "2026-02-17",
+        "2026-02-22",
+        "2026-02-27",
+        "2026-03-04",
+        "2026-03-06",
+        "2026-03-09",
+        "2026-03-14",
+        "2026-03-16",
+        "2026-03-29"
+      ],
+      "s2_scene_ids": [
+        "20260217T052809_20260217T053212_T43RGM",
+        "20260217T054121_20260217T054115_T43RGM",
+        "20260222T052831_20260222T053952_T43RGM",
+        "20260227T052659_20260227T053334_T43RGM",
+        "20260304T052721_20260304T053709_T43RGM",
+        "20260306T053251_20260306T053952_T43RGM",
+        "20260309T052639_20260309T053923_T43RGM",
+        "20260314T052651_20260314T053526_T43RGM",
+        "20260316T053251_20260316T053954_T43RGM",
+        "20260329T052639_20260329T053637_T43RGM"
+      ],
+      "s2_mean_scene_cloud_pct": 19.17,
+      "dw_scene_count": 7,
+      "cs_band": "cs_cdf",
+      "cs_clear_threshold": 0.6,
+      "scl_exclude_classes": [
+        3,
+        8,
+        9,
+        10
+      ],
+      "min_clear_obs": 2,
+      "n_obs_min": 6,
+      "n_obs_median": 7.0,
+      "n_obs_p95": 9.0,
+      "low_obs_pct": 0.0,
+      "anchor": {
+        "worldcover_asset": null
+      },
+      "files_sha256": {
+        "s2_bands.tif": "26953dde15c32f3fa698151a074a0703104dedfa3efe7208e62909a8dcfebfa2",
+        "n_obs.tif": "b9af393b6157bec7d9ea24c9b250879b85a7dbd4593a7b6c540d134446a41ccf",
+        "dw_probs6.tif": "5fdc5bd6b89d0f4d1060a73cdfdf7cc6981d299c91da9c3fce5231dbeb63dead",
+        "dw_class.tif": "7af61c0d9491abf56b2530322efb6e7aae516dcfec9da16a79f96f2846d61aca",
+        "dw_conf.tif": "81e271d641ef2dfb4731603ec32c63c900100749072778f5238c575eb6386ee9"
+      },
+      "generated_at_utc": "2026-12-25T05:17:18.004587+00:00"
+    }
+  ]
+}

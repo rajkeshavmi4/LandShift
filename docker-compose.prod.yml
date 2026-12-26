@@ -1,0 +1,32 @@
+# Production overrides:
+#   docker compose -f docker-compose.yml -f docker-compose.prod.yml up -d --build
+
+services:
+  postgres:
+    restart: unless-stopped
+    ports: []
+    deploy:
+      resources:
+        limits:
+          memory: 2G
+
+  api:
+    restart: unless-stopped
+    environment:
+      LANDSHIFT_ENV: production
+      LOG_LEVEL: INFO
+    ports: []
+    deploy:
+      resources:
+        limits:
+          cpus: "2.0"
+          memory: 3G
+
+  frontend:
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    deploy:
+      resources:
+        limits:
+          memory: 256M

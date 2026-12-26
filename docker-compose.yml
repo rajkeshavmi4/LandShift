@@ -1,0 +1,67 @@
+# LandShift v1 — Precomputed Greater Noida Stack
+# Deliberately excludes Celery, Redis, and live Earth Engine credentials.
+
+services:
+  postgres:
+    image: postgis/postgis:16-3.4-alpine
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-landshift}
+      POSTGRES_USER: ${POSTGRES_USER:-landshift}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-change-me-in-production}
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "127.0.0.1:5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-landshift} -d ${POSTGRES_DB:-landshift}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build:
+      context: .
+      dockerfile: backend/Dockerfile
+    environment:
+      LANDSHIFT_ENV: ${LANDSHIFT_ENV:-development}
+      LOG_LEVEL: ${LOG_LEVEL:-INFO}
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER:-landshift}:${POSTGRES_PASSWORD:-change-me-in-production}@postgres:5432/${POSTGRES_DB:-landshift}
+      CONFIG_DIR: /app/config
+      DATA_DIR: /app/data/precomputed
+      MAPS_DIR: /app/data/maps
+      CACHE_DIR: /app/data/cache
+      ARTIFACTS_DIR: /app/artifacts
+      MIN_AREA_HA: ${MIN_AREA_HA:-1.0}
+      MAX_AREA_HA: ${MAX_AREA_HA:-25000.0}
+      MIN_CHANGE_PATCH_HA: ${MIN_CHANGE_PATCH_HA:-0.5}
+      DEFAULT_CONF_THRESHOLD: ${DEFAULT_CONF_THRESHOLD:-0.40}
+      MIN_CLEAR_OBS: ${MIN_CLEAR_OBS:-2}
+      CORS_ORIGINS: ${CORS_ORIGINS:-http://localhost:8080,http://127.0.0.1:8080}
+      RATE_LIMIT_JOBS_PER_MIN: ${RATE_LIMIT_JOBS_PER_MIN:-15}
+      RATE_LIMIT_READS_PER_MIN: ${RATE_LIMIT_READS_PER_MIN:-240}
+      MAX_CONCURRENT_JOBS: ${MAX_CONCURRENT_JOBS:-2}
+    volumes:
+      - ./config:/app/config:ro
+      - ./data/precomputed:/app/data/precomputed:ro
+      - ./data/maps:/app/data/maps:ro
+      - ./artifacts:/app/artifacts:ro
+      - jobcache:/app/data/cache
+    depends_on:
+      postgres:
+        condition: service_healthy
+    ports:
+      - "127.0.0.1:8000:8000"
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend/Dockerfile
+    depends_on:
+      api:
+        condition: service_healthy
+    ports:
+      - "8080:80"
+
+volumes:
+  pgdata:
+  jobcache:

@@ -1,0 +1,33 @@
+name: greater_noida
+display_name: "Greater Noida, India"
+country: "India"
+# WGS84 bounding box covering Greater Noida West through Kasna / outer industrial sectors
+bbox_wgs84:
+  west: 77.42
+  south: 28.38
+  east: 77.58
+  north: 28.62
+# Optional path to an official GeoJSON boundary polygon (relative to repo root).
+# When null, the WGS84 bounding box above defines the v1 query boundary.
+boundary_geojson: null
+
+# Projected equal-area/metric CRS for pixel grid alignment and hectare math (UTM Zone 43N)
+crs_metric: "EPSG:32643"
+pixel_size_m: 10
+
+# Query & change-detection defaults
+min_area_ha: 1.0
+max_area_ha: 25000.0
+min_change_patch_ha: 0.5
+mmu_connectivity: 8
+default_conf_threshold: 0.60
+
+# Geographic 3-way split (anti-leakage)
+split:
+  block_size_m: 2000
+  buffer_m: 200
+  seed: 42
+  ratios:
+    train: 0.60
+    val: 0.20
+    test: 0.20

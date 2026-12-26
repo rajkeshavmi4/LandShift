@@ -1,0 +1,50 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+secrets/
+*service-account*.json
+*service_account*.json
+*gee-key*.json
+*credentials*.json
+
+# Precomputed rasters, raw data & runtime caches
+data/raw/
+data/precomputed/
+data/maps/
+data/cache/
+data/validation/chips/
+artifacts/models/
+*.tif
+*.tiff
+*.cog
+*.joblib
+*.pkl
+*.pdf
+*.db
+*.sqlite*
+
+# Allow slim runtime cloud bundle (108 MB total, max file 11.8 MB) for Option 1 deploy
+!deploy_bundle/
+!deploy_bundle/**
+!deploy_bundle/**/*.tif
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

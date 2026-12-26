@@ -1,0 +1,47 @@
+{
+  "model_version": "raw_dynamic_world_4class_v1",
+  "season": "spring_rabi",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "classes": [
+    {
+      "id": 0,
+      "key": "water",
+      "label": "Water",
+      "color": "#2B83BA",
+      "description": "Rivers, canals, ponds, reservoirs, and standing open water."
+    },
+    {
+      "id": 1,
+      "key": "vegetation",
+      "label": "Vegetation",
+      "color": "#2CA02C",
+      "description": "Combined trees, grass, shrub, and cropland (probability-summed from Dynamic World)."
+    },
+    {
+      "id": 2,
+      "key": "built_up",
+      "label": "Built-up",
+      "color": "#D7191C",
+      "description": "Buildings, paved roads, industrial roofs, concrete lots, and urban structures."
+    },
+    {
+      "id": 3,
+      "key": "bare_land",
+      "label": "Bare land",
+      "color": "#B89B74",
+      "description": "Exposed soil, cleared plots, sand, or construction earthworks."
+    }
+  ],
+  "confidence_threshold": 0.4,
+  "min_change_patch_ha": 0.5,
+  "frozen_at_utc": "2026-12-25T07:30:09.836145+00:00"
+}

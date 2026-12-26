@@ -1,0 +1,65 @@
+ignore_value: 255
+nodata_value: 254
+
+classes:
+  - id: 0
+    key: water
+    label: "Water"
+    color: "#2B83BA"
+    description: "Rivers, canals, ponds, reservoirs, and standing open water."
+    worldcover_codes: [80]
+    dynamicworld_codes: [0]
+
+  - id: 1
+    key: trees
+    label: "Trees"
+    color: "#1B7837"
+    description: "Woody tree canopy, orchards, parks with dense trees, and plantations."
+    worldcover_codes: [10]
+    dynamicworld_codes: [1]
+
+  - id: 2
+    key: other_vegetation
+    label: "Other vegetation"
+    color: "#A6D96A"
+    description: "Grassland, open lawns, scrub, and shrubland (non-tree, non-crop vegetation)."
+    worldcover_codes: [20, 30]
+    dynamicworld_codes: [2, 5]
+
+  - id: 3
+    key: cropland
+    label: "Cropland"
+    color: "#E6AB02"
+    description: "Active or clearly managed agricultural fields (Rabi-season signal in Feb-Mar)."
+    worldcover_codes: [40]
+    dynamicworld_codes: [4]
+
+  - id: 4
+    key: built_up
+    label: "Built-up"
+    color: "#D7191C"
+    description: "Buildings, paved roads, industrial roofs, concrete lots, and urban structures."
+    worldcover_codes: [50]
+    dynamicworld_codes: [6]
+
+  - id: 5
+    key: bare_land
+    label: "Bare land"
+    color: "#B89B74"
+    description: "Exposed soil, cleared plots, sand, riverbeds, or construction earthworks."
+    worldcover_codes: [60]
+    dynamicworld_codes: [7]
+
+excluded:
+  worldcover_codes: [70, 90, 95, 100]  # Snow/ice, wetland, mangroves, moss/lichen
+  dynamicworld_codes: [3, 8]           # Flooded vegetation, snow/ice
+
+weak_labels:
+  # For anchor years (2020/2021) where both ESA WorldCover and Dynamic World exist
+  require_wc_dw_agreement: true
+  min_dw_confidence_anchor: 0.70
+  # For non-anchor years (only used if multi-year training is selected on val)
+  min_dw_confidence_other: 0.75
+  anchor_worldcover_assets:
+    2020: "ESA/WorldCover/v100"
+    2021: "ESA/WorldCover/v200"

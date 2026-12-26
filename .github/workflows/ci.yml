@@ -1,0 +1,51 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install Python dependencies
+        run: |
+          pip install --upgrade pip
+          pip install -r backend/requirements.txt
+      - name: Syntax check (ml & backend)
+        run: python -m compileall -q ml backend/app
+      - name: Run unit tests (ML pipeline, split isolation, weights, MMU)
+        run: pytest ml/tests -v
+
+  frontend:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: frontend
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - name: Install dependencies
+        run: npm install --no-audit --no-fund
+      - name: Run Vitest unit tests
+        run: npm test
+      - name: Type-check and production build
+        run: npm run build
+
+  docker-validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate Docker Compose config
+        run: docker compose -f docker-compose.yml -f docker-compose.prod.yml config --quiet
+      - name: Build backend Docker image
+        run: docker build -f backend/Dockerfile -t landshift-api:ci .
+      - name: Build frontend Docker image
+        run: docker build -f frontend/Dockerfile -t landshift-frontend:ci .

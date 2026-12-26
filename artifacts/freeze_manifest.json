@@ -1,0 +1,282 @@
+{
+  "model_version": "raw_dynamic_world_4class_v1",
+  "selected_model": "raw_dynamic_world",
+  "selected_model_path": null,
+  "scheme": "4-class",
+  "classes": [
+    {
+      "id": 0,
+      "key": "water",
+      "label": "Water",
+      "color": "#2B83BA",
+      "description": "Rivers, canals, ponds, reservoirs, and standing open water."
+    },
+    {
+      "id": 1,
+      "key": "vegetation",
+      "label": "Vegetation",
+      "color": "#2CA02C",
+      "description": "Combined trees, grass, shrub, and cropland (probability-summed from Dynamic World)."
+    },
+    {
+      "id": 2,
+      "key": "built_up",
+      "label": "Built-up",
+      "color": "#D7191C",
+      "description": "Buildings, paved roads, industrial roofs, concrete lots, and urban structures."
+    },
+    {
+      "id": 3,
+      "key": "bare_land",
+      "label": "Bare land",
+      "color": "#B89B74",
+      "description": "Exposed soil, cleared plots, sand, or construction earthworks."
+    }
+  ],
+  "season": "spring_rabi",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+  ],
+  "paired_validation_years": [
+    2020,
+    2025
+  ],
+  "confidence_threshold": 0.4,
+  "min_change_patch_ha": 0.5,
+  "mmu_connectivity": 8,
+  "min_clear_obs": 2,
+  "selection_rule": "Original pre-committed rule applied post-0.5 ha MMU: adopt RF only if it beats raw Dynamic World on mean Macro-F1 / mIoU AND equal-or-higher change F1. Neither RF candidate met the rule under 6-class or 4-class. 4-class selected over 6-class for far higher static F1/mIoU/OA.",
+  "metrics_label": "validation, used for model selection, not an independent test",
+  "val_csv_sha256": "091e5116ba7f59725e7753e36d02b7a9235e06a30e604b1eac77858b7a8a170b",
+  "test_status": "UNOPENED_AND_UNEVALUATED",
+  "known_limitations": [
+    "Validation metrics come from the val split used for model selection, NOT an independent locked test set.",
+    "Raw Dynamic World severely under-detects bare land in Greater Noida (val bare_land F1 = 0.000 in both 2020 and 2025; cleared/earthwork plots are often merged into built-up or vegetation).",
+    "Trees, other vegetation (grass/shrub), and cropland are merged into a single vegetation class because 10 m spring-season imagery caused heavy trees<->cropland confusion.",
+    "Visible land cover change only \u2014 never establishes legal ownership, title, boundaries, or encroachment."
+  ],
+  "validation_summary": {
+    "note": "validation, used for model selection, not an independent test",
+    "mean_macro_f1_weighted": 0.5304,
+    "mean_miou_weighted": 0.4153,
+    "mean_macro_f1_unweighted": 0.5733,
+    "mean_miou_unweighted": 0.4786,
+    "oa_2020_unweighted": 0.7819148936170213,
+    "oa_2025_unweighted": 0.6084656084656085,
+    "oa_2020_weighted": 0.7307035649142362,
+    "oa_2025_weighted": 0.655935929414549,
+    "per_class_2020_unweighted": {
+      "water": {
+        "precision": 1.0,
+        "recall": 0.9166666666666666,
+        "f1": 0.9565217391304348,
+        "iou": 0.9166666666666666,
+        "support_n": 24,
+        "support_weight": 24.0
+      },
+      "vegetation": {
+        "precision": 0.8518518518518519,
+        "recall": 0.8598130841121495,
+        "f1": 0.8558139534883721,
+        "iou": 0.7479674796747967,
+        "support_n": 107,
+        "support_weight": 107.0
+      },
+      "built_up": {
+        "precision": 0.5689655172413793,
+        "recall": 0.8048780487804879,
+        "f1": 0.6666666666666666,
+        "iou": 0.5,
+        "support_n": 41,
+        "support_weight": 41.0
+      },
+      "bare_land": {
+        "precision": null,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0,
+        "support_n": 16,
+        "support_weight": 16.0
+      }
+    },
+    "per_class_2025_unweighted": {
+      "water": {
+        "precision": 1.0,
+        "recall": 0.76,
+        "f1": 0.8636363636363636,
+        "iou": 0.76,
+        "support_n": 25,
+        "support_weight": 25.0
+      },
+      "vegetation": {
+        "precision": 0.6021505376344086,
+        "recall": 0.7088607594936709,
+        "f1": 0.6511627906976745,
+        "iou": 0.4827586206896552,
+        "support_n": 79,
+        "support_weight": 79.0
+      },
+      "built_up": {
+        "precision": 0.5263157894736842,
+        "recall": 0.6779661016949152,
+        "f1": 0.5925925925925926,
+        "iou": 0.42105263157894735,
+        "support_n": 59,
+        "support_weight": 59.0
+      },
+      "bare_land": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "iou": 0.0,
+        "support_n": 26,
+        "support_weight": 26.0
+      }
+    },
+    "confusion_matrix_2020_counts": [
+      [
+        22,
+        1,
+        1,
+        0
+      ],
+      [
+        0,
+        92,
+        15,
+        0
+      ],
+      [
+        0,
+        8,
+        33,
+        0
+      ],
+      [
+        0,
+        7,
+        9,
+        0
+      ]
+    ],
+    "confusion_matrix_2025_counts": [
+      [
+        19,
+        5,
+        0,
+        1
+      ],
+      [
+        0,
+        56,
+        23,
+        0
+      ],
+      [
+        0,
+        19,
+        40,
+        0
+      ],
+      [
+        0,
+        13,
+        13,
+        0
+      ]
+    ],
+    "change_at_frozen_tau": {
+      "tau": 0.4,
+      "unc_pct": 4.8,
+      "conf_n": 179,
+      "all_w": {
+        "n_eval": 188,
+        "true_change_n": 35,
+        "pred_change_n": 25,
+        "counts": {
+          "tp": 10,
+          "fp": 15,
+          "fn": 25,
+          "tn": 138
+        },
+        "weights": {
+          "tp": 26585.842429309523,
+          "fp": 42300.80994344762,
+          "fn": 30182.56699867846,
+          "tn": 557061.2744315879
+        },
+        "precision": 0.3859360487638317,
+        "recall": 0.4683210732376476,
+        "f1": 0.4231559325714624
+      },
+      "all_u": {
+        "n_eval": 188,
+        "true_change_n": 35,
+        "pred_change_n": 25,
+        "counts": {
+          "tp": 10,
+          "fp": 15,
+          "fn": 25,
+          "tn": 138
+        },
+        "weights": {
+          "tp": 10.0,
+          "fp": 15.0,
+          "fn": 25.0,
+          "tn": 138.0
+        },
+        "precision": 0.4,
+        "recall": 0.2857142857142857,
+        "f1": 0.3333333333333333
+      },
+      "conf_only_w": {
+        "n_eval": 179,
+        "true_change_n": 34,
+        "pred_change_n": 25,
+        "counts": {
+          "tp": 10,
+          "fp": 15,
+          "fn": 24,
+          "tn": 130
+        },
+        "weights": {
+          "tp": 26585.842429309523,
+          "fp": 42300.80994344762,
+          "fn": 29468.734512816554,
+          "tn": 540233.6744315878
+        },
+        "precision": 0.3859360487638317,
+        "recall": 0.4742849536935807,
+        "f1": 0.42557356887063336
+      },
+      "conf_only_u": {
+        "n_eval": 179,
+        "true_change_n": 34,
+        "pred_change_n": 25,
+        "counts": {
+          "tp": 10,
+          "fp": 15,
+          "fn": 24,
+          "tn": 130
+        },
+        "weights": {
+          "tp": 10.0,
+          "fp": 15.0,
+          "fn": 24.0,
+          "tn": 130.0
+        },
+        "precision": 0.4,
+        "recall": 0.29411764705882354,
+        "f1": 0.3389830508474576
+      }
+    }
+  },
+  "frozen_at_utc": "2026-12-25T07:30:09.836145+00:00"
+}

@@ -1,0 +1,258 @@
+{
+  "crs_metric": "EPSG:32643",
+  "seed": 42,
+  "buffer_m": 200,
+  "warning": "STRICTLY LOCKED TEST SPLIT. Never use for tuning, thresholds, or model choice.",
+  "blocks": [
+    {
+      "block_id": "B_00_00",
+      "row": 0,
+      "col": 0,
+      "xmin": 736600.0,
+      "ymin": 3141670.0,
+      "xmax": 738600.0,
+      "ymax": 3143670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_00_02",
+      "row": 0,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3141670.0,
+      "xmax": 742600.0,
+      "ymax": 3143670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_00_03",
+      "row": 0,
+      "col": 3,
+      "xmin": 742600.0,
+      "ymin": 3141670.0,
+      "xmax": 744600.0,
+      "ymax": 3143670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_00_04",
+      "row": 0,
+      "col": 4,
+      "xmin": 744600.0,
+      "ymin": 3141670.0,
+      "xmax": 746600.0,
+      "ymax": 3143670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_02_02",
+      "row": 2,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3145670.0,
+      "xmax": 742600.0,
+      "ymax": 3147670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_02_06",
+      "row": 2,
+      "col": 6,
+      "xmin": 748600.0,
+      "ymin": 3145670.0,
+      "xmax": 750600.0,
+      "ymax": 3147670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_02_07",
+      "row": 2,
+      "col": 7,
+      "xmin": 750600.0,
+      "ymin": 3145670.0,
+      "xmax": 752600.0,
+      "ymax": 3147670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_03_01",
+      "row": 3,
+      "col": 1,
+      "xmin": 738600.0,
+      "ymin": 3147670.0,
+      "xmax": 740600.0,
+      "ymax": 3149670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_04_01",
+      "row": 4,
+      "col": 1,
+      "xmin": 738600.0,
+      "ymin": 3149670.0,
+      "xmax": 740600.0,
+      "ymax": 3151670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_05_01",
+      "row": 5,
+      "col": 1,
+      "xmin": 738600.0,
+      "ymin": 3151670.0,
+      "xmax": 740600.0,
+      "ymax": 3153670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_05_05",
+      "row": 5,
+      "col": 5,
+      "xmin": 746600.0,
+      "ymin": 3151670.0,
+      "xmax": 748600.0,
+      "ymax": 3153670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_06_05",
+      "row": 6,
+      "col": 5,
+      "xmin": 746600.0,
+      "ymin": 3153670.0,
+      "xmax": 748600.0,
+      "ymax": 3155670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_07_06",
+      "row": 7,
+      "col": 6,
+      "xmin": 748600.0,
+      "ymin": 3155670.0,
+      "xmax": 750600.0,
+      "ymax": 3157670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_08_00",
+      "row": 8,
+      "col": 0,
+      "xmin": 736600.0,
+      "ymin": 3157670.0,
+      "xmax": 738600.0,
+      "ymax": 3159670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_09_01",
+      "row": 9,
+      "col": 1,
+      "xmin": 738600.0,
+      "ymin": 3159670.0,
+      "xmax": 740600.0,
+      "ymax": 3161670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_09_02",
+      "row": 9,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3159670.0,
+      "xmax": 742600.0,
+      "ymax": 3161670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_09_03",
+      "row": 9,
+      "col": 3,
+      "xmin": 742600.0,
+      "ymin": 3159670.0,
+      "xmax": 744600.0,
+      "ymax": 3161670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_10_02",
+      "row": 10,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3161670.0,
+      "xmax": 742600.0,
+      "ymax": 3163670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_10_05",
+      "row": 10,
+      "col": 5,
+      "xmin": 746600.0,
+      "ymin": 3161670.0,
+      "xmax": 748600.0,
+      "ymax": 3163670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_11_00",
+      "row": 11,
+      "col": 0,
+      "xmin": 736600.0,
+      "ymin": 3163670.0,
+      "xmax": 738600.0,
+      "ymax": 3165670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_11_02",
+      "row": 11,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3163670.0,
+      "xmax": 742600.0,
+      "ymax": 3165670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_12_07",
+      "row": 12,
+      "col": 7,
+      "xmin": 750600.0,
+      "ymin": 3165670.0,
+      "xmax": 752600.0,
+      "ymax": 3167670.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_13_02",
+      "row": 13,
+      "col": 2,
+      "xmin": 740600.0,
+      "ymin": 3167670.0,
+      "xmax": 742600.0,
+      "ymax": 3168610.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_13_03",
+      "row": 13,
+      "col": 3,
+      "xmin": 742600.0,
+      "ymin": 3167670.0,
+      "xmax": 744600.0,
+      "ymax": 3168610.0,
+      "split": "test"
+    },
+    {
+      "block_id": "B_13_05",
+      "row": 13,
+      "col": 5,
+      "xmin": 746600.0,
+      "ymin": 3167670.0,
+      "xmax": 748600.0,
+      "ymax": 3168610.0,
+      "split": "test"
+    }
+  ]
+}

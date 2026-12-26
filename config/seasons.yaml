@@ -1,0 +1,40 @@
+default_season: spring_rabi
+years: [2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
+paired_validation_years: [2020, 2025]
+
+seasons:
+  spring_rabi:
+    label: "Spring / Rabi (Feb 15 – Mar 31)"
+    start_mmdd: "02-15"
+    end_mmdd: "03-31"
+    rationale: >-
+      Selected after checking IMD 1991-2020 fog climatology for Delhi-NCR:
+      January averages 21.6 fog days (Safdarjung) / 20.7 (Palam), causing severe
+      ground-fog contamination missed by standard cloud masks. Fog drops sharply
+      by mid-February (Feb: 10.9/13.1 days; Mar: 3.5/6.0 days). Mature Rabi crops
+      remain spectrally distinct from bare land before April harvest.
+
+  early_post_monsoon:
+    label: "Early Post-Monsoon (Oct 01 – Oct 25)"
+    start_mmdd: "10-01"
+    end_mmdd: "10-25"
+    rationale: >-
+      Optional secondary window for clarity cross-check. Post-monsoon air is
+      relatively washed clean (Oct: 3.4/2.3 fog days), stopping before late-October
+      stubble-burning smoke peaks.
+
+masking:
+  s2_collection: "COPERNICUS/S2_SR_HARMONIZED"
+  cs_plus_collection: "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED"
+  dynamic_world_collection: "GOOGLE/DYNAMICWORLD/V1"
+  cs_band: "cs_cdf"
+  cs_clear_threshold: 0.60
+  # Additional Sentinel-2 SCL mask to suppress residual fog/shadow/cirrus
+  # 3=Cloud Shadow, 8=Cloud Medium Prob, 9=Cloud High Prob, 10=Thin Cirrus
+  scl_exclude_classes: [3, 8, 9, 10]
+  reflectance_scale: 0.0001
+  min_clear_obs: 2
+  max_scene_cloud_pct: 80
+  bands_10m: ["B2", "B3", "B4", "B8"]
+  bands_20m: ["B5", "B6", "B7", "B8A", "B11", "B12"]
+  tile_size_px: 512
